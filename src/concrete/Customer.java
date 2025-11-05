@@ -10,7 +10,8 @@ public class Customer implements Observer {
     }
 
     @Override
-    public void update(String message) {
+    public String update(String message) {
         System.out.println("Customer " + name + " received notification: " + message);
+        return message;
     }
 }

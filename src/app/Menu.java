@@ -6,6 +6,16 @@ import java.util.List;
 public class Menu implements Subject {
     private List<Observer> observers = new ArrayList<>();
     private List<String> dishes = new ArrayList<>();
+    private String message;
+
+    public void setMessage(String message) {
+        this.message = message;
+        notifyObservers();
+    }
+
+    public String getMessage() {
+        return message;
+    }
 
     public void addDish(String dish) {
         dishes.add(dish);
@@ -35,3 +45,29 @@ public class Menu implements Subject {
         }
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//    @Override
+//    public void notifyObservers() {
+//    List<String> reversedDishes = new ArrayList<>(dishes);
+//        java.util.Collections.reverse(reversedDishes);
+//        for (Observer observer : observers) {
+//            observer.update(message);
+//        }
+//    }
+

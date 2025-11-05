@@ -3,14 +3,15 @@ package concrete;
 import app.Observer;
 
 public class Waiter implements Observer {
-    private String name;
+    private String id;
 
-    public Waiter(String name) {
-        this.name = name;
+    public Waiter(String id) {
+        this.id = id;
     }
 
     @Override
-    public void update(String message) {
-        System.out.println("Waiter " + name + " received notification: " + message);
+    public String update(String message) {
+        System.out.println("Waiter " + id + " got update: " + message);
+        return message;
     }
 }
